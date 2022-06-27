@@ -46,5 +46,5 @@ Here is any parameters for this Query Path
 This section lists any developers who worked on this repository.
 
 | Developer's Name | Join Date | Leave Date | Purpose |
-|:--- |:--- |:--- |
+|:--- |:--- |:--- |:--- |
 |Someone|2022.01.31|2022.12.31|Initial development|
