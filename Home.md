@@ -26,10 +26,10 @@ Should the host be a Azure Function, Web App, or something else? <Azure Function
 
 Does this require a hosted database? <yes / no>
 
-# Query Info
-Below is information regarding any query paths and their parameters for this project.
+# Project Layout / Query Info
+Below is information regarding any query paths and their parameters for this project. Developers are asked to have 1 sub-section here for each query path.
 
-Developers are asked to have 1 sub-section here for each query path.
+If the project does not include any query paths, this section should include a description of any major parts of the program. Length and depth of this description should be sufficient for a dev to get a basic understanding before reading the code.
 
 ## Query Path & Parameters
 ### Query Path
