@@ -13,18 +13,18 @@ Here is any applicable security information to keep in mind with this project.
 
 |Security Question |Is Applicable? |
 |---: | :--- |
-|Does project process PII?|<yes / no / unknown>|
-|Does project store PII?|<yes / no / unknown>|
-|Does project process PHI?|<yes / no / unknown>|
-|Does project store PHI?|<yes / no / unknown>|
-|What type of endpoint is needed?|<external / IP restricted / not needed / unknown>|
+|Does project process PII?|<Yes / No / unknown>|
+|Does project store PII?|<Yes / No / unknown>|
+|Does project process PHI?|<Yes / No / unknown>|
+|Does project store PHI?|<Yes / No / unknown>|
+|What type of endpoint is needed?|<External / IP restricted / Not Needed / Unknown>|
 
 ## Ongoing Scope
-Does this project require on-going hosting by Red Pepper Software? <yes / no>
+Does this project require on-going hosting by Red Pepper Software? <Yes / No>
 
 Should the host be a Azure Function, Web App, or something else? <Azure Function / Web App / ??>
 
-Does this require a hosted database? <yes / no>
+Does this require a hosted database? <Yes / No>
 
 # Project Layout / Query Info
 Below is information regarding any query paths and their parameters for this project. Developers are asked to have 1 sub-section here for each query path.
@@ -40,7 +40,7 @@ Here is any parameters for this Query Path
 
 |Name | Required or Not | Description |
 |:--- |:--- |:--- |
-|name1|<required / optional>|The person's name|
+|name1|<Required / Optional>|The person's name|
 
 # Development Team
 This section lists any developers who worked on this repository.
