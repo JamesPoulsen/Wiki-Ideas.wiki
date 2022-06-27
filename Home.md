@@ -36,8 +36,6 @@ If the project does not include any query paths, this section should include a d
 <insert query path here. Do not include the full endpoint URL as that is out of the scope of this documentation>
 
 ### Query Parameters
-Here is any parameters for this Query Path
-
 |Name | Required or Not | Description |
 |:--- |:--- |:--- |
 |name1|<Required / Optional>|The person's name|
