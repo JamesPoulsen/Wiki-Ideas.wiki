@@ -43,6 +43,8 @@ Here is any parameters for this Query Path
 |name1|<required / optional>|The person's name|
 
 # Development Team
-| Developer's Name | Join Date | Leave Date |
+This section lists any developers who worked on this repository.
+
+| Developer's Name | Join Date | Leave Date | Purpose |
 |:--- |:--- |:--- |
-|Someone|2022.01.31|2022.12.31|
+|Someone|2022.01.31|2022.12.31|Initial development|
