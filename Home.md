@@ -19,6 +19,13 @@ Here is any applicable security information to keep in mind with this project.
 |Does project store PHI?|<yes / no / unknown>|
 |What type of endpoint is needed?|<external / IP restricted / not needed / unknown>|
 
+## Ongoing Scope
+Does this project require on-going hosting by Red Pepper Software? <yes / no>
+
+Should the host be a Azure Function, Web App, or something else? <Azure Function / Web App / ??>
+
+Does this require a hosted database? <yes / no>
+
 # Query Info
 Below is information regarding any query paths and their parameters for this project.
 
