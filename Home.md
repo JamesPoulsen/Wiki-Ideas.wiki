@@ -32,10 +32,13 @@ Below is information regarding any query paths and their parameters for this pro
 If the project does not include any query paths, this section should include a description of any major parts of the program. Length and depth of this description should be sufficient for a dev to get a basic understanding before reading the code.
 
 ## Query Path & Parameters
-### Query Path
+### Query Title
+#### Query Path
+/something - HTTP Get/Post
+
 <insert query path here. Do not include the full endpoint URL as that is out of the scope of this documentation>
 
-### Query Parameters
+#### Query Parameters
 |Name | Required or Not | Description |
 |:--- |:--- |:--- |
 |name1|<Required / Optional>|The person's name|
