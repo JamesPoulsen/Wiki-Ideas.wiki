@@ -38,7 +38,7 @@ If the project does not include any query paths, this section should include a d
 ### Query Parameters
 Here is any parameters for this Query Path
 
-|Parameter Name | Required or Not | Parameter Description |
+|Name | Required or Not | Description |
 |:--- |:--- |:--- |
 |name1|<required / optional>|The person's name|
 
