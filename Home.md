@@ -34,7 +34,7 @@ If the project does not include any query paths, this section should include a d
 ## Query Path & Parameters
 ### Query Title
 #### Query Path
-/something - HTTP Get/Post
+`/something` - HTTP Get/Post
 
 Found in <codefilename.cs> - link to it
 
